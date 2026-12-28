@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0B1220"/>
+<text x="24" y="34" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="22">分镜线框 · 屿风 YF-600（1600×900 / 24fps / 768 帧 / 6 镜）</text>
+<g><rect x="16" y="56" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="30" y="86" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S1 · 开场</text>
+<text x="503" y="86" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">0–107 · 108f</text>
+<rect x="30" y="102" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="40" y="120" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">型号 · 主张</text>
+<rect x="30" y="138" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<rect x="30" y="370" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="40" y="393" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+<g><rect x="549" y="56" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="563" y="86" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S2 · 快充</text>
+<text x="1036" y="86" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">108–263 · 156f</text>
+<rect x="563" y="102" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="573" y="120" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">30 分钟回到 80%</text>
+<rect x="563" y="138" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<rect x="563" y="370" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="573" y="393" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+<g><rect x="1082" y="56" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="1096" y="86" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S3 · 能量环</text>
+<text x="1569" y="86" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">264–455 · 192f</text>
+<rect x="1096" y="102" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="1106" y="120" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">能量环 + 剩余 % / 余 min</text>
+<rect x="1096" y="138" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<circle cx="1332" cy="248" r="73" fill="none" stroke="#4FD1C5" stroke-width="12" stroke-dasharray="260 999"/>
+<rect x="1096" y="370" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="1106" y="393" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+<g><rect x="16" y="506" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="30" y="536" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S4 · 口位布局</text>
+<text x="503" y="536" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">456–587 · 132f</text>
+<rect x="30" y="552" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="40" y="570" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">六口逐口点亮</text>
+<rect x="30" y="588" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<rect x="50" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="122" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="194" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="266" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="338" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="410" y="616" width="62" height="60" rx="6" fill="#16324D" stroke="#4FD1C5" stroke-opacity="0.5"/>
+<rect x="30" y="820" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="40" y="843" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+<g><rect x="549" y="506" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="563" y="536" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S5 · 七重保护</text>
+<text x="1036" y="536" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">588–707 · 120f</text>
+<rect x="563" y="552" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="573" y="570" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">7 个保护芯片逐条</text>
+<rect x="563" y="588" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<rect x="575" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="639" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="703" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="767" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="831" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="895" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="959" y="618" width="56" height="52" rx="8" fill="#16324D" stroke="#F6AD55" stroke-opacity="0.6"/>
+<rect x="563" y="820" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="573" y="843" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+<g><rect x="1082" y="506" width="501" height="370" rx="10" fill="#132033" stroke="#2E4B6E"/>
+<text x="1096" y="536" fill="#4FD1C5" font-family="Noto Sans CJK SC, sans-serif" font-size="20">S6 · 收尾</text>
+<text x="1569" y="536" text-anchor="end" fill="#7C93AE" font-family="DejaVu Sans Mono, monospace" font-size="16">708–767 · 60f</text>
+<rect x="1096" y="552" width="473" height="26" rx="4" fill="#1B2F49"/>
+<text x="1106" y="570" fill="#8FD3FF" font-family="Noto Sans CJK SC, sans-serif" font-size="15">落版</text>
+<rect x="1096" y="588" width="473" height="220" rx="6" fill="#0E1B2C" stroke="#26405E"/>
+<rect x="1096" y="820" width="473" height="34" rx="6" fill="#0E1B2C" stroke="#2E4B6E"/>
+<text x="1106" y="843" fill="#E8F1FF" font-family="Noto Sans CJK SC, sans-serif" font-size="14">字幕条（中/英切换）· 右下进度条 · 右上角标</text>
+</g>
+</svg>

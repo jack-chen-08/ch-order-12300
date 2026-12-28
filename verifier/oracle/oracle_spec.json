@@ -1,0 +1,27 @@
+{
+  "note": "独立 oracle 规格：验证方按 task/TASK.md 重抄一遍规格表，不 import 被测代码",
+  "fps": 24,
+  "duration_s": 32,
+  "total_frames": 768,
+  "last_frame": 767,
+  "canvas": { "w": 1600, "h": 900 },
+  "ring": { "from": 264, "to": 455 },
+  "default_power": "中",
+  "powers": ["低", "中", "高"],
+  "scenes": [
+    { "id": "S1", "name": "开场", "from": 0, "to": 107, "title": "屿风 YF-600", "beats": [24, 56] },
+    { "id": "S2", "name": "快充", "from": 108, "to": 263, "title": "30 分钟回充 80%", "beats": [132, 180, 228] },
+    { "id": "S3", "name": "能量环", "from": 264, "to": 455, "title": "能量还能撑多久", "beats": [288, 336, 384, 432] },
+    { "id": "S4", "name": "口位布局", "from": 456, "to": 587, "title": "六口同时输出", "beats": [480, 524, 568] },
+    { "id": "S5", "name": "七重保护", "from": 588, "to": 707, "title": "七重保护", "beats": [612, 660] },
+    { "id": "S6", "name": "收尾", "from": 708, "to": 767, "title": "屿风 YF-600 · 户外不断电", "beats": [732] }
+  ],
+  "readout_template": "{sceneId} {sceneName} · 帧 {frame}/{last} · {seconds}s · 分拍 {beatsShown}/{beatsTotal} · 电量 {soc}% · 余 {remain}min · 载 {power} · 字幕 {lang} · sum={sum}",
+  "badge_template": "{sceneId} {frame4}/{last}",
+  "csv": {
+    "file": "inputs/放电效率.csv",
+    "cols": { "power": "功率档", "watts": "标称功率W", "minutes": "实测续航min", "eff": "转换效率%" }
+  },
+  "subtitles": "inputs/字幕_zh_en.json",
+  "forbidden_in_frame": ["屿风能源"]
+}

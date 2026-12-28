@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "product": "屿风 YF-600",
+    "note": "脱敏虚拟：单位名、参数、认证编号均为自撰；画面内不出现「屿风能源」字样"
+  },
+  "S1": { "zh": "600W 便携储能，户外不断电", "en": "600W portable power, off-grid all day" },
+  "S2": { "zh": "双向逆变快充，30 分钟回到 80%", "en": "Bidirectional fast charge, 80% in 30 minutes" },
+  "S3": { "zh": "能量环按剩余电量走，续航读实测表", "en": "The energy ring tracks what is left against measured runtime" },
+  "S4": { "zh": "四路 AC 加 USB-C 与 USB-A，六口同时输出", "en": "Four AC outlets plus USB-C and USB-A, six ports at once" },
+  "S5": { "zh": "过压、过流、过温、短路、过放、过充、浪涌", "en": "Over-voltage, over-current, over-temperature, short circuit, over-discharge, over-charge, surge" },
+  "S6": { "zh": "屿风 YF-600，随车随行", "en": "Yufeng YF-600, ready on the road" }
+}

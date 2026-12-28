@@ -1,0 +1,54 @@
+{
+  "note": "变异体（12300）：每条在 reference 上做一处定向破坏，跑验证器必须红（FAIL）。",
+  "expect": "FAIL",
+  "mutants": [
+    {
+      "id": "M1",
+      "title": "帧率少 1 帧（24→23，帧数 768→736）",
+      "file": "solution/src/timeline.mjs",
+      "find": "export const FPS = 24;",
+      "replace": "export const FPS = 23;",
+      "caught_by": ["test_03_state_matches_oracle_all_frames", "test_04_readout_line_format", "test_12_scene_stagger_visible_in_pixels"]
+    },
+    {
+      "id": "M2",
+      "title": "分拍一次性全出（镜首帧就有全部拍）",
+      "file": "solution/src/timeline.mjs",
+      "find": "  for (const b of bs) if (b <= f) n += 1;",
+      "replace": "  n = bs.length;",
+      "caught_by": ["test_03_state_matches_oracle_all_frames", "test_04_readout_line_format"]
+    },
+    {
+      "id": "M3",
+      "title": "字幕不跟随语言切换（恒中文）",
+      "file": "solution/src/timeline.mjs",
+      "find": "  return LANGS.includes(value) ? value : 'zh';",
+      "replace": "  return 'zh';",
+      "caught_by": ["test_09_lang_toggle", "test_03_state_matches_oracle_all_frames"]
+    },
+    {
+      "id": "M4",
+      "title": "剩余电量算术错（只扣一半）",
+      "file": "solution/src/timeline.mjs",
+      "find": "  const soc = 100 * (1 - reveal);",
+      "replace": "  const soc = 100 * (1 - reveal * 0.5);",
+      "caught_by": ["test_05_ring_matches_oracle", "test_03_state_matches_oracle_all_frames"]
+    },
+    {
+      "id": "M5",
+      "title": "绘制掺随机噪点（同帧画不出一样像素）",
+      "file": "solution/src/render.mjs",
+      "find": "  background(ctx, W, H, si);",
+      "replace": "  background(ctx, W, H, si);\n  ctx.save(); ctx.fillStyle = `rgba(255,255,255,${Math.random() * 0.05})`; ctx.fillRect(0, 0, W, H); ctx.restore();",
+      "caught_by": ["test_10_pixel_determinism"]
+    },
+    {
+      "id": "M6",
+      "title": "续航写死 96 分钟（改 CSV 与切档都不跟随）",
+      "file": "solution/src/timeline.mjs",
+      "find": "  const remainMin = (soc / 100) * Number(minutes || 0);",
+      "replace": "  const remainMin = (soc / 100) * 96;",
+      "caught_by": ["test_05_ring_matches_oracle", "test_16_csv_mutation_changes_curve", "test_21_power_switch_recalcs_runtime"]
+    }
+  ]
+}

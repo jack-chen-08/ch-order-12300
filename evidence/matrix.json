@@ -1,0 +1,170 @@
+{
+  "initial": {
+    "exit_code": 1,
+    "passed": "5",
+    "failed": "16",
+    "errors": "0",
+    "failed_names": [
+      "test_01_solution_files_present",
+      "test_03_state_matches_oracle_all_frames",
+      "test_04_readout_line_format",
+      "test_05_ring_matches_oracle",
+      "test_06_scene_buttons_jump_to_first_frame",
+      "test_07_slider_scrub",
+      "test_08_play_advances",
+      "test_09_lang_toggle",
+      "test_10_pixel_determinism",
+      "test_11_export_png",
+      "test_12_scene_stagger_visible_in_pixels",
+      "test_13_distinct_colors",
+      "test_14_subtitle_bar_is_night_blue_not_black",
+      "test_16_csv_mutation_changes_curve",
+      "test_18_no_console_errors_after_tour",
+      "test_21_power_switch_recalcs_runtime"
+    ],
+    "tail": "16 failed, 5 passed in 218.03s (0:03:38)",
+    "node": {
+      "exit_code": 1,
+      "pass": "0",
+      "fail": "-",
+      "tail": "缺 solution/tests/timeline.test.mjs"
+    },
+    "verdict": "FAIL"
+  },
+  "empty": {
+    "exit_code": 1,
+    "passed": "1",
+    "failed": "4",
+    "errors": "16",
+    "failed_names": [
+      "test_01_solution_files_present",
+      "test_15_no_hardcoded_csv_numbers",
+      "test_16_csv_mutation_changes_curve",
+      "test_17_no_external_refs"
+    ],
+    "tail": "4 failed, 1 passed, 16 errors in 31.82s",
+    "verdict": "FAIL"
+  },
+  "reference": {
+    "exit_code": 0,
+    "passed": "21",
+    "failed": "0",
+    "errors": "0",
+    "failed_names": [],
+    "tail": "21 passed in 17.64s",
+    "node": {
+      "exit_code": 0,
+      "pass": "17",
+      "fail": "0",
+      "tail": "# duration_ms 242.790901"
+    },
+    "verdict": "PASS"
+  },
+  "variant": {
+    "exit_code": 0,
+    "passed": "21",
+    "failed": "0",
+    "errors": "0",
+    "failed_names": [],
+    "tail": "21 passed in 17.23s",
+    "node": {
+      "exit_code": 0,
+      "pass": "17",
+      "fail": "0",
+      "tail": "# duration_ms 88.770001"
+    },
+    "verdict": "PASS"
+  },
+  "mutants": [
+    {
+      "id": "M1",
+      "title": "帧率少 1 帧（24→23，帧数 768→736）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format",
+        "test_07_slider_scrub",
+        "test_12_scene_stagger_visible_in_pixels"
+      ],
+      "declared_hits": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format",
+        "test_12_scene_stagger_visible_in_pixels"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M2",
+      "title": "分拍一次性全出（镜首帧就有全部拍）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format"
+      ],
+      "declared_hits": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M3",
+      "title": "字幕不跟随语言切换（恒中文）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_09_lang_toggle"
+      ],
+      "declared_hits": [
+        "test_09_lang_toggle"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M4",
+      "title": "剩余电量算术错（只扣一半）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_04_readout_line_format",
+        "test_05_ring_matches_oracle",
+        "test_16_csv_mutation_changes_curve",
+        "test_21_power_switch_recalcs_runtime"
+      ],
+      "declared_hits": [
+        "test_05_ring_matches_oracle"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M5",
+      "title": "绘制掺随机噪点（同帧画不出一样像素）",
+      "file": "solution/src/render.mjs",
+      "caught": true,
+      "failed": [
+        "test_10_pixel_determinism"
+      ],
+      "declared_hits": [
+        "test_10_pixel_determinism"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M6",
+      "title": "续航写死 96 分钟（改 CSV 与切档都不跟随）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_16_csv_mutation_changes_curve",
+        "test_21_power_switch_recalcs_runtime"
+      ],
+      "declared_hits": [
+        "test_16_csv_mutation_changes_curve",
+        "test_21_power_switch_recalcs_runtime"
+      ],
+      "verdict": "CAUGHT"
+    }
+  ]
+}

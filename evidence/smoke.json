@@ -1,0 +1,207 @@
+{
+  "url": "http://127.0.0.1:59369/solution/index.html",
+  "chrome": "/home/ubuntuuser/.cache/ms-playwright/chromium-1260/chrome-linux64/chrome",
+  "frames": {
+    "0": {
+      "state": {
+        "frame": 0,
+        "sceneId": "S1",
+        "sceneName": "开场",
+        "sceneIndex": 0,
+        "sceneTitle": "屿风 YF-600",
+        "beatsShown": 0,
+        "beatsTotal": 2,
+        "progress": 0,
+        "seconds": 0,
+        "lang": "zh",
+        "power": "中",
+        "sub": "600W 便携储能，户外不断电",
+        "chart": {
+          "reveal": 0,
+          "soc": 100,
+          "remainMin": 96,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "24a4eb94"
+      },
+      "meta": "S1 开场 · 帧 0/767 · 0.00s · 分拍 0/2 · 电量 100.0% · 余 96min · 载 中 · 字幕 zh · sum=24a4eb94",
+      "sub": "600W 便携储能，户外不断电",
+      "png": "frame_0000.png",
+      "png_bytes": 405809
+    },
+    "150": {
+      "state": {
+        "frame": 150,
+        "sceneId": "S2",
+        "sceneName": "快充",
+        "sceneIndex": 1,
+        "sceneTitle": "30 分钟回充 80%",
+        "beatsShown": 1,
+        "beatsTotal": 3,
+        "progress": 0.1953125,
+        "seconds": 6.25,
+        "lang": "zh",
+        "power": "中",
+        "sub": "双向逆变快充，30 分钟回到 80%",
+        "chart": {
+          "reveal": 0,
+          "soc": 100,
+          "remainMin": 96,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "6c317a46"
+      },
+      "meta": "S2 快充 · 帧 150/767 · 6.25s · 分拍 1/3 · 电量 100.0% · 余 96min · 载 中 · 字幕 zh · sum=6c317a46",
+      "sub": "双向逆变快充，30 分钟回到 80%",
+      "png": "frame_0150.png",
+      "png_bytes": 370488
+    },
+    "360": {
+      "state": {
+        "frame": 360,
+        "sceneId": "S3",
+        "sceneName": "能量环",
+        "sceneIndex": 2,
+        "sceneTitle": "能量还能撑多久",
+        "beatsShown": 2,
+        "beatsTotal": 4,
+        "progress": 0.46875,
+        "seconds": 15,
+        "lang": "zh",
+        "power": "中",
+        "sub": "能量环按剩余电量走，续航读实测表",
+        "chart": {
+          "reveal": 0.5026178010471204,
+          "soc": 49.73821989528796,
+          "remainMin": 47.748691099476446,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "d0850a55"
+      },
+      "meta": "S3 能量环 · 帧 360/767 · 15.00s · 分拍 2/4 · 电量 49.7% · 余 48min · 载 中 · 字幕 zh · sum=d0850a55",
+      "sub": "能量环按剩余电量走，续航读实测表",
+      "png": "frame_0360.png",
+      "png_bytes": 431685
+    },
+    "520": {
+      "state": {
+        "frame": 520,
+        "sceneId": "S4",
+        "sceneName": "口位布局",
+        "sceneIndex": 3,
+        "sceneTitle": "六口同时输出",
+        "beatsShown": 1,
+        "beatsTotal": 3,
+        "progress": 0.6770833333333334,
+        "seconds": 21.666666666666668,
+        "lang": "zh",
+        "power": "中",
+        "sub": "四路 AC 加 USB-C 与 USB-A，六口同时输出",
+        "chart": {
+          "reveal": 1,
+          "soc": 0,
+          "remainMin": 0,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "69cb78dc"
+      },
+      "meta": "S4 口位布局 · 帧 520/767 · 21.67s · 分拍 1/3 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=69cb78dc",
+      "sub": "四路 AC 加 USB-C 与 USB-A，六口同时输出",
+      "png": "frame_0520.png",
+      "png_bytes": 393085
+    },
+    "650": {
+      "state": {
+        "frame": 650,
+        "sceneId": "S5",
+        "sceneName": "七重保护",
+        "sceneIndex": 4,
+        "sceneTitle": "七重保护",
+        "beatsShown": 1,
+        "beatsTotal": 2,
+        "progress": 0.8463541666666666,
+        "seconds": 27.083333333333332,
+        "lang": "zh",
+        "power": "中",
+        "sub": "过压、过流、过温、短路、过放、过充、浪涌",
+        "chart": {
+          "reveal": 1,
+          "soc": 0,
+          "remainMin": 0,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "b80ee322"
+      },
+      "meta": "S5 七重保护 · 帧 650/767 · 27.08s · 分拍 1/2 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=b80ee322",
+      "sub": "过压、过流、过温、短路、过放、过充、浪涌",
+      "png": "frame_0650.png",
+      "png_bytes": 417225
+    },
+    "760": {
+      "state": {
+        "frame": 760,
+        "sceneId": "S6",
+        "sceneName": "收尾",
+        "sceneIndex": 5,
+        "sceneTitle": "屿风 YF-600 · 户外不断电",
+        "beatsShown": 1,
+        "beatsTotal": 1,
+        "progress": 0.9895833333333334,
+        "seconds": 31.666666666666668,
+        "lang": "zh",
+        "power": "中",
+        "sub": "屿风 YF-600，随车随行",
+        "chart": {
+          "reveal": 1,
+          "soc": 0,
+          "remainMin": 0,
+          "eff": 91.2,
+          "watts": 400
+        },
+        "sum": "6de9aa2d"
+      },
+      "meta": "S6 收尾 · 帧 760/767 · 31.67s · 分拍 1/1 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=6de9aa2d",
+      "sub": "屿风 YF-600，随车随行",
+      "png": "frame_0760.png",
+      "png_bytes": 439640
+    }
+  },
+  "jump_s3": {
+    "frame": 264,
+    "sceneId": "S3"
+  },
+  "power_switch": {
+    "frames": [
+      360,
+      360,
+      360
+    ],
+    "remain": [
+      90.52,
+      47.75,
+      30.34
+    ],
+    "meta_mid": "S3 能量环 · 帧 360/767 · 15.00s · 分拍 2/4 · 电量 49.7% · 余 48min · 载 中 · 字幕 zh · sum=d0850a55"
+  },
+  "play_0_9s": {
+    "frame": 22,
+    "seconds": 0.9166666666666666
+  },
+  "redraw_identical": true,
+  "dataurl_len": 1627802,
+  "export_png": {
+    "prefix": "data:image/png;base64,",
+    "len": 1627802
+  },
+  "lang": {
+    "zh": "能量环按剩余电量走，续航读实测表",
+    "en": "The energy ring tracks what is left against measured runtime",
+    "differs": true
+  },
+  "js_errors": []
+}

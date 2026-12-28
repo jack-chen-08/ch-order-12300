@@ -1,0 +1,42 @@
+# mutants · 6 条定向破坏（每条都必须被 verifier 抓红）
+
+复跑命令：python3 scripts/run_matrix.py --only mutants（逐条施改变异体后跑 verifier）
+期望：6/6 全部被抓（每条 exit != 0）
+实跑：6/6 抓到（红），漏网 0 条
+
+M1 帧率少 1 帧（24→23，帧数 768→736）
+  改动：solution/src/timeline.mjs :: 'export const FPS = 24;' → 'export const FPS = 23;'
+  pytest exit=1 通过=17 失败=4 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames', 'test_04_readout_line_format', 'test_12_scene_stagger_visible_in_pixels']
+  失败用例：test_03_state_matches_oracle_all_frames、test_04_readout_line_format、test_07_slider_scrub、test_12_scene_stagger_visible_in_pixels
+
+M2 分拍一次性全出（镜首帧就有全部拍）
+  改动：solution/src/timeline.mjs :: 'for (const b of bs) if (b <= f) n += 1;' → 'n = bs.length;'
+  pytest exit=1 通过=19 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames', 'test_04_readout_line_format']
+  失败用例：test_03_state_matches_oracle_all_frames、test_04_readout_line_format
+
+M3 字幕不跟随语言切换（恒中文）
+  改动：solution/src/timeline.mjs :: "return LANGS.includes(value) ? value : 'zh';" → "return 'zh';"
+  pytest exit=1 通过=20 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_09_lang_toggle']
+  失败用例：test_09_lang_toggle
+
+M4 剩余电量算术错（只扣一半）
+  改动：solution/src/timeline.mjs :: 'const soc = 100 * (1 - reveal);' → 'const soc = 100 * (1 - reveal * 0.5);'
+  pytest exit=1 通过=17 失败=4 → 抓到（红）
+  声明应抓用例命中：['test_05_ring_matches_oracle']
+  失败用例：test_04_readout_line_format、test_05_ring_matches_oracle、test_16_csv_mutation_changes_curve、test_21_power_switch_recalcs_runtime
+
+M5 绘制掺随机噪点（同帧画不出一样像素）
+  改动：solution/src/render.mjs :: 'background(ctx, W, H, si);' → 'background(ctx, W, H, si);\n  ctx.save(); ctx.fillStyle = `rg'
+  pytest exit=1 通过=20 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_10_pixel_determinism']
+  失败用例：test_10_pixel_determinism
+
+M6 续航写死 96 分钟（改 CSV 与切档都不跟随）
+  改动：solution/src/timeline.mjs :: 'const remainMin = (soc / 100) * Number(minutes || 0);' → 'const remainMin = (soc / 100) * 96;'
+  pytest exit=1 通过=19 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_16_csv_mutation_changes_curve', 'test_21_power_switch_recalcs_runtime']
+  失败用例：test_16_csv_mutation_changes_curve、test_21_power_switch_recalcs_runtime
+

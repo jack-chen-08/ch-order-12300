@@ -1,0 +1,116 @@
+复跑命令：cd solution && node --test tests/timeline.test.mjs
+期望末行：# fail 0
+实跑 exit=0
+
+TAP version 13
+# Subtest: T01 成片规格：24fps × 32s = 768 帧，画布 1600×900
+ok 1 - T01 成片规格：24fps × 32s = 768 帧，画布 1600×900
+  ---
+  duration_ms: 1.5845
+  type: 'test'
+  ...
+# Subtest: T02 六镜连续无缝，并集恰为 0..767
+ok 2 - T02 六镜连续无缝，并集恰为 0..767
+  ---
+  duration_ms: 0.2051
+  type: 'test'
+  ...
+# Subtest: T03 镜标题逐字照规格表
+ok 3 - T03 镜标题逐字照规格表
+  ---
+  duration_ms: 0.1613
+  type: 'test'
+  ...
+# Subtest: T04 边界取镜逐点对齐
+ok 4 - T04 边界取镜逐点对齐
+  ---
+  duration_ms: 0.2738
+  type: 'test'
+  ...
+# Subtest: T05 帧号换算与钳位
+ok 5 - T05 帧号换算与钳位
+  ---
+  duration_ms: 0.1718
+  type: 'test'
+  ...
+# Subtest: T06 全片进度与镜内进度
+ok 6 - T06 全片进度与镜内进度
+  ---
+  duration_ms: 0.1608
+  type: 'test'
+  ...
+# Subtest: T07 分拍计数口径（帧 ≥ 起始帧即计入）
+ok 7 - T07 分拍计数口径（帧 ≥ 起始帧即计入）
+  ---
+  duration_ms: 0.2843
+  type: 'test'
+  ...
+# Subtest: T08 分拍计数逐帧单调、镜首帧恒为 0
+ok 8 - T08 分拍计数逐帧单调、镜首帧恒为 0
+  ---
+  duration_ms: 1.6394
+  type: 'test'
+  ...
+# Subtest: T09 能量环算术：reveal / soc / remainMin
+ok 9 - T09 能量环算术：reveal / soc / remainMin
+  ---
+  duration_ms: 0.5086
+  type: 'test'
+  ...
+# Subtest: T10 读数行逐字格式 + 指纹 8 位小写十六进制
+ok 10 - T10 读数行逐字格式 + 指纹 8 位小写十六进制
+  ---
+  duration_ms: 0.7597
+  type: 'test'
+  ...
+# Subtest: T11 镜号角标四位补零
+ok 11 - T11 镜号角标四位补零
+  ---
+  duration_ms: 0.2518
+  type: 'test'
+  ...
+# Subtest: T12 双语字幕 6 镜齐全，英文行纯 ASCII
+ok 12 - T12 双语字幕 6 镜齐全，英文行纯 ASCII
+  ---
+  duration_ms: 0.2528
+  type: 'test'
+  ...
+# Subtest: T13 CSV 解析加固：缺列 / 非数值 / 行数不足都会报错
+ok 13 - T13 CSV 解析加固：缺列 / 非数值 / 行数不足都会报错
+  ---
+  duration_ms: 0.5881
+  type: 'test'
+  ...
+# Subtest: T14 切功率档：续航跟着表变，档位字段跟着变
+ok 14 - T14 切功率档：续航跟着表变，档位字段跟着变
+  ---
+  duration_ms: 0.2517
+  type: 'test'
+  ...
+# Subtest: T15 指纹确定：同帧同值、相邻帧异值
+ok 15 - T15 指纹确定：同帧同值、相邻帧异值
+  ---
+  duration_ms: 0.3664
+  type: 'test'
+  ...
+# Subtest: T16 源码无随机数与系统时钟（否则像素不可复现）
+ok 16 - T16 源码无随机数与系统时钟（否则像素不可复现）
+  ---
+  duration_ms: 0.4057
+  type: 'test'
+  ...
+# Subtest: T17 状态字段齐全（验收按这些键比对）
+ok 17 - T17 状态字段齐全（验收按这些键比对）
+  ---
+  duration_ms: 0.1809
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 84.2018

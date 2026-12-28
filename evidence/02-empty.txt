@@ -1,0 +1,7 @@
+# empty · 没有 solution 目录
+
+复跑命令：python3 scripts/run_matrix.py（删掉 solution 再跑 verifier）
+期望：FAIL（必红）
+实跑：pytest exit=1 通过=1 失败=4 错误=16
+末行：4 failed, 1 passed, 16 errors in 31.82s
+失败用例：test_01_solution_files_present、test_15_no_hardcoded_csv_numbers、test_16_csv_mutation_changes_curve、test_17_no_external_refs

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>屿风 YF-600 · 产品介绍片（代码生成视频，脱敏虚拟）</title>
+<style>
+  :root { --bg:#0C1A24; --panel:#122A36; --edge:#2C4A5C; --text:#F2F7FA; --dim:#8AA6B4; --amber:#FFB860; --teal:#5EE0C8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif; }
+  .wrap { max-width: 1640px; margin: 0 auto; padding: 18px 20px 40px; }
+  canvas#stage { display: block; width: 1600px; height: 900px; max-width: 100%;
+    background: #0C1A24; border: 1px solid var(--edge); border-radius: 10px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 8px; }
+  button { background: var(--panel); color: var(--text); border: 1px solid var(--edge);
+    border-radius: 8px; padding: 8px 14px; font-size: 15px; cursor: pointer; }
+  button:hover { border-color: var(--amber); }
+  button.on { background: var(--amber); color: #1A1206; border-color: var(--amber); font-weight: 700; }
+  #play { min-width: 96px; font-weight: 700; }
+  input[type=range]#frame { flex: 1 1 420px; min-width: 260px; }
+  .meta { font-family: "DejaVu Sans Mono", ui-monospace, monospace; font-size: 14px; color: var(--amber);
+    background: #0B2230; border: 1px solid var(--edge); border-radius: 8px; padding: 8px 12px; }
+  .sub { margin-top: 8px; padding: 10px 14px; background: #0B2230; border-left: 4px solid var(--amber);
+    border-radius: 8px; font-size: 18px; }
+  .err { color: #F2705A; font-size: 14px; min-height: 18px; }
+  a#download { color: var(--teal); font-size: 14px; }
+  .tag { color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="stage" width="1600" height="900"></canvas>
+
+  <div class="bar">
+    <button id="play" title="播放 / 暂停">▶ 播放</button>
+    <input id="frame" type="range" min="0" max="767" step="1" value="0">
+    <span class="tag">帧 0..767 / 24 fps / 32 s</span>
+  </div>
+
+  <div class="bar">
+    <span class="tag">章节</span>
+    <button class="scene-btn" data-scene="0" data-scene-frame="0">S1 开场</button>
+    <button class="scene-btn" data-scene="1" data-scene-frame="108">S2 快充</button>
+    <button class="scene-btn" data-scene="2" data-scene-frame="264">S3 能量环</button>
+    <button class="scene-btn" data-scene="3" data-scene-frame="456">S4 口位布局</button>
+    <button class="scene-btn" data-scene="4" data-scene-frame="588">S5 七重保护</button>
+    <button class="scene-btn" data-scene="5" data-scene-frame="708">S6 收尾</button>
+  </div>
+
+  <div class="bar">
+    <span class="tag">功率档</span>
+    <button class="power-btn" data-power="低">低 200W</button>
+    <button class="power-btn on" data-power="中">中 400W</button>
+    <button class="power-btn" data-power="高">高 600W</button>
+    <span class="tag">字幕</span>
+    <button id="lang-zh" class="on">中文</button>
+    <button id="lang-en">EN</button>
+    <button id="export">导出当前帧 PNG</button>
+    <a id="download" href="#" download="YF600.png">导出结果在此</a>
+  </div>
+
+  <div id="meta" class="meta">素材加载中…</div>
+  <div id="sub" class="sub">—</div>
+  <div id="err" class="err"></div>
+  <p class="tag">素材全部虚构脱敏；画面内只出型号，不出现品牌全称。必须从包根起 HTTP 服务后打开本页。</p>
+</div>
+<script type="module" src="./src/app.mjs"></script>
+</body>
+</html>

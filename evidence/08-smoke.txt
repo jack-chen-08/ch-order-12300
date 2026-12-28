@@ -1,0 +1,12 @@
+复跑命令：python3 solution/tools/smoke.py
+期望末行：RESULT: PASS
+实跑 exit=0
+
+{"jump_s3": {"frame": 264, "sceneId": "S3"}, "power_switch": {"frames": [360, 360, 360], "remain": [90.52, 47.75, 30.34], "meta_mid": "S3 能量环 · 帧 360/767 · 15.00s · 分拍 2/4 · 电量 49.7% · 余 48min · 载 中 · 字幕 zh · sum=d0850a55"}, "play_0_9s": {"frame": 22, "seconds": 0.9166666666666666}, "redraw_identical": true, "lang": {"zh": "能量环按剩余电量走，续航读实测表", "en": "The energy ring tracks what is left against measured runtime", "differs": true}, "export_png": {"prefix": "data:image/png;base64,", "len": 1627802}, "js_errors": []}
+  帧 0: S1 开场 · 帧 0/767 · 0.00s · 分拍 0/2 · 电量 100.0% · 余 96min · 载 中 · 字幕 zh · sum=24a4eb94 | png=405809B
+  帧 150: S2 快充 · 帧 150/767 · 6.25s · 分拍 1/3 · 电量 100.0% · 余 96min · 载 中 · 字幕 zh · sum=6c317a46 | png=370488B
+  帧 360: S3 能量环 · 帧 360/767 · 15.00s · 分拍 2/4 · 电量 49.7% · 余 48min · 载 中 · 字幕 zh · sum=d0850a55 | png=431685B
+  帧 520: S4 口位布局 · 帧 520/767 · 21.67s · 分拍 1/3 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=69cb78dc | png=393085B
+  帧 650: S5 七重保护 · 帧 650/767 · 27.08s · 分拍 1/2 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=b80ee322 | png=417225B
+  帧 760: S6 收尾 · 帧 760/767 · 31.67s · 分拍 1/1 · 电量 0.0% · 余 0min · 载 中 · 字幕 zh · sum=6de9aa2d | png=439640B
+RESULT: PASS
